@@ -1,4 +1,4 @@
-"""Put the data into src/page_template.html and write index.html."""
+"""Combine the page template, styles, script and data into one index.html."""
 import json
 from pathlib import Path
 
@@ -15,6 +15,10 @@ if __name__ == "__main__":
         for country, g in load().sort_values(["country", "year"]).groupby("country")
     ]
     data = "[\n" + ",\n".join(json.dumps(r, separators=(",", ":")) for r in rows) + "]"
-    template = (ROOT / "src" / "page_template.html").read_text(encoding="utf-8")
-    (ROOT / "index.html").write_text(template.replace("/*DATA*/", data), encoding="utf-8")
+    src = ROOT / "src"
+    css = (src / "page.css").read_text(encoding="utf-8")
+    js = (src / "page.js").read_text(encoding="utf-8").replace("__DATA__", data)
+    page = (src / "page_template.html").read_text(encoding="utf-8")
+    page = page.replace("__CSS__", css).replace("__JS__", js)
+    (ROOT / "index.html").write_text(page, encoding="utf-8")
     print("Wrote index.html")
