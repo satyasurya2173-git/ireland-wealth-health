@@ -14,9 +14,6 @@ h3{font-size:18px;line-height:1.3;margin:0 0 6px}p{margin:0;max-width:66ch;text-
 svg{display:block;width:100%}svg text{font:500 13px "Schibsted Grotesk",system-ui,sans-serif;fill:var(--soft)}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px}a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<main>
-<style>
 .top{padding-top:clamp(14px,1.6vw,24px)}.by{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;margin-bottom:clamp(14px,2vw,28px)}.by nav{display:flex;gap:24px}.by a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}.by a:hover{color:var(--hot)}.lede{margin-top:14px;font-size:18px;color:var(--soft)}
 .bar{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin:26px 0 10px}
 .bar button,.bar select{font:500 16px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
@@ -32,7 +29,26 @@ svg{display:block;width:100%}svg text{font:500 13px "Schibsted Grotesk",system-u
 .note{font-size:14px;color:var(--soft);margin-top:10px}
 @media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0}.facts dd{font-size:clamp(21px,5.4vw,34px)}.facts dt,.facts small{font-size:14px}}
 @media(max-width:600px){#main{height:400px}.time{order:3;flex-basis:100%}.bar select{order:4;flex:1 1 100%;max-width:none}.bar #play{flex:1}}
+.field{background:var(--field);color:#fff}.field p{margin-top:14px;font-size:17px}
+#gaps{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,.8vw,12px);margin-top:36px;height:320px}
+#gaps div{position:relative}#gaps i{position:absolute;left:0;right:0;background:#fff;min-height:2px}#gaps b{position:absolute;left:-8px;right:-8px;text-align:center;font-size:clamp(13px,1.6vw,19px);font-variant-numeric:tabular-nums}
+#gaps span{position:absolute;left:-8px;right:-8px;bottom:0;text-align:center;font-size:14px}
+@media(max-width:600px){#gaps{height:270px}#gaps div:nth-child(even) span{display:none}#gaps b{letter-spacing:-.04em}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px 64px;align-items:center}.two p{margin-top:16px;color:var(--soft)}#ranks{height:340px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.why{border-top:1px solid var(--rule)}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:36px}.cols p{color:var(--soft)}.big{font-size:52px;font-weight:700;line-height:1;letter-spacing:-.03em;margin-bottom:12px;color:var(--hot)!important}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.lim ul{margin:26px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}.lim li p{color:var(--soft)}
+details{margin-top:36px;border-top:1px solid var(--rule)}summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:700}summary::before{content:"+";width:24px;font-size:20px;color:var(--hot)}details[open] summary::before{content:"−"}
+details+details{margin-top:0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px 8px 9px 0;text-align:right;border-bottom:1px solid var(--rule)}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:var(--soft)}
+pre{overflow-x:auto;background:light-dark(#f3f4f7,#181a21);padding:18px;border-radius:8px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 24px}
+#copy{font:500 15px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+footer{font-size:14px;color:var(--soft);margin-top:32px}
+@media(max-width:760px){.lim ul{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){table{font-size:14px}}
+.end h2{max-width:none}.end a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:1px solid #fff;color:#fff;text-decoration:none;font-weight:500}.end a:first-child{background:#fff;color:#1a2bb8}.end a:hover{text-decoration:underline}.end :focus-visible{outline-color:#fff}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 </style>
+</head><body>
+<main>
 <section class="band top"><div class="in">
 <header class="by"><b>Satya Surya Narayana Karnatakapu</b><nav aria-label="Profiles"><a href="https://github.com/satyasurya2173-git">GitHub</a><a href="https://www.linkedin.com/in/ss-narayana-karnatakapu/">LinkedIn</a></nav></header>
 <h1>Ireland got rich faster than it got long-lived</h1>
@@ -53,32 +69,17 @@ svg{display:block;width:100%}svg text{font:500 13px "Schibsted Grotesk",system-u
 <p class="note">Each dot is a country, sized by population. The line is the life expectancy you would expect at each income in that year. Select a dot to follow that country through the whole page.</p>
 </div></section>
 
-<style>
-.field{background:var(--field);color:#fff}.field p{margin-top:14px;font-size:17px}
-#gaps{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,.8vw,12px);margin-top:36px;height:320px}
-#gaps div{position:relative}#gaps i{position:absolute;left:0;right:0;background:#fff;min-height:2px}#gaps b{position:absolute;left:-8px;right:-8px;text-align:center;font-size:clamp(13px,1.6vw,19px);font-variant-numeric:tabular-nums}
-#gaps span{position:absolute;left:-8px;right:-8px;bottom:0;text-align:center;font-size:14px}
-@media(max-width:600px){#gaps{height:270px}#gaps div:nth-child(even) span{display:none}#gaps b{letter-spacing:-.04em}}
-</style>
 <section class="band field"><div class="in">
 <h2 id="h2a"></h2>
 <p>Years of life expectancy above or below what the country's income alone would predict, refitted across all 142 countries every five years.</p>
 <div id="gaps" role="img"></div>
 </div></section>
 
-<style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px 64px;align-items:center}.two p{margin-top:16px;color:var(--soft)}#ranks{height:340px}
-@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band"><div class="in two">
 <div><h2 id="h2b"></h2><p>Rank among 142 countries, with first place at the top. Ranks strip out the worldwide rise in both measures and leave only relative progress.</p></div>
 <svg id="ranks" role="img"></svg>
 </div></section>
 
-<style>
-.why{border-top:1px solid var(--rule)}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:36px}.cols p{color:var(--soft)}.big{font-size:52px;font-weight:700;line-height:1;letter-spacing:-.03em;margin-bottom:12px;color:var(--hot)!important}
-@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band why"><div class="in">
 <h2>Each extra dollar goes with a smaller gain in life</h2>
 <div class="cols">
@@ -87,15 +88,6 @@ svg{display:block;width:100%}svg text{font:500 13px "Schibsted Grotesk",system-u
 <div><p class="big">−25.9 years</p><h3>The largest shortfall in 2007</h3><p>That was Swaziland, with Angola, Botswana and South Africa close behind. Income misses a great deal, and the HIV epidemic in southern Africa is the starkest case.</p></div>
 </div></div></section>
 
-<style>
-.lim ul{margin:26px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}.lim li p{color:var(--soft)}
-details{margin-top:36px;border-top:1px solid var(--rule)}summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:700}summary::before{content:"+";width:24px;font-size:20px;color:var(--hot)}details[open] summary::before{content:"−"}
-details+details{margin-top:0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px 8px 9px 0;text-align:right;border-bottom:1px solid var(--rule)}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:var(--soft)}
-pre{overflow-x:auto;background:light-dark(#f3f4f7,#181a21);padding:18px;border-radius:8px;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;margin:10px 0 24px}
-#copy{font:500 15px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
-footer{font-size:14px;color:var(--soft);margin-top:32px}
-@media(max-width:760px){.lim ul{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){table{font-size:14px}}
-</style>
 <section class="band why lim"><div class="in">
 <h2>What this can and cannot tell you</h2>
 <ul>
@@ -118,9 +110,6 @@ for year, g in df.groupby("year"):
     print(year, round(ie.lifeExp - expected, 1))</code></pre></details>
 <footer>Data: <a href="https://www.gapminder.org/data/">Gapminder</a>, 142 countries at five-year intervals, as packaged with Plotly. Income is GDP per person in inflation-adjusted dollars. Country names are as they appear in the dataset. The trend is an unweighted least-squares fit on log income.</footer>
 </div></section>
-<style>
-.end h2{max-width:none}.end a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;border:1px solid #fff;color:#fff;text-decoration:none;font-weight:500}.end a:first-child{background:#fff;color:#1a2bb8}.end a:hover{text-decoration:underline}.end :focus-visible{outline-color:#fff}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-</style>
 <section class="band field end"><div class="in">
 <h2>Satya Surya Narayana Karnatakapu</h2>
 <p>Data analyst with an MSc in Data Science and Analytics from Maynooth University and about 15 months at Tata Consultancy Services. Looking for data analyst and junior data science roles in Ireland.</p>

@@ -7,6 +7,16 @@ data for 142 countries, a yearly regression of life expectancy on log income, an
 
 **[Open the live page](https://satyasurya2173-git.github.io/ireland-wealth-health/)**, or download the repo and open `index.html` in a browser.
 
+## Skills and tools
+
+| Area | Used for |
+|---|---|
+| **Python** (pandas, NumPy) | data checks, yearly least-squares regressions, residuals, R², ranks |
+| **pytest** | testing the data and the headline numbers |
+| **JavaScript and SVG** | animated bubble chart, rank chart, tooltips and country picker, with no chart library |
+| **HTML and CSS** | responsive page with dark mode and keyboard-friendly controls |
+| **Git and GitHub Pages** | version control and hosting |
+
 ## Key findings
 
 | Ireland | 1952 | 2007 |
@@ -47,8 +57,10 @@ pytest -q                   # 5 tests
 index.html               the finished interactive page
 src/get_data.py          save the Gapminder data that ships with Plotly
 src/analysis.py          data checks, yearly regressions, gaps and ranks
-src/build_page.py        put the data into the page template
-src/page_template.html   page design, charts and interaction
+src/build_page.py        combine template, styles, script and data
+src/page_template.html   page text and structure
+src/page.css             page design, dark mode and phone layout
+src/page.js              charts, animation and interaction
 tests/test_analysis.py   checks on the data and the headline numbers
 results/                 CSV tables, JSON summary, screenshot
 ```
