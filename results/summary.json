@@ -1,0 +1,17 @@
+{
+  "countries": 142,
+  "ireland_income_multiple": 7.81,
+  "ireland_life_gain_years": 11.98,
+  "ireland_gap_1952": 9.19,
+  "ireland_gap_2007": -2.51,
+  "ireland_income_rank": [
+    26,
+    5
+  ],
+  "ireland_life_rank": [
+    15,
+    22
+  ],
+  "r2_log_2007": 0.654,
+  "r2_dollars_2007": 0.461
+}
